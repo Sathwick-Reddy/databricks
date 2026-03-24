@@ -1,0 +1,20 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Sanju",
+      "age": 21,
+      "skills": ["Python", "SQL"]
+    },
+    {
+      "id": 2,
+      "name": "Ravi",
+      "age": 22,
+      "skills": ["Java", "Spark"]
+    }
+  ],
+  "company": {
+    "name": "ABC Corp",
+    "location": "Chennai"
+  }
+}

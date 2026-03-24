@@ -1,0 +1,7 @@
+id,name,age,salary,city
+1,Sanju,21.0,50000.0,Chennai
+2,Ravi,,60000.0,
+3,,23.0,,Mumbai
+4,Neha,,45000.0,Delhi
+5,Amit,25.0,,
+6,,22.0,52000.0,Bangalore
